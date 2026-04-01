@@ -12,7 +12,7 @@ export default function FavoriteSongs() {
       title: "Evaluasi",
       artist: "Hindia",
       cover: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi1KCQmUu-aRBk7jcA7prtqJ_2xgKpBhi3bw&s",
-      url: "/public/music/Evaluasi.mp3"
+      url: "/music/Evaluasi.mp3"
     },
   ];
 

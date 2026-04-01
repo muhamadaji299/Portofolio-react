@@ -7,31 +7,24 @@ export default function Experience() {
 
   const experiences = [
     {
-      period: "5 Month",
+      period: "3 Years",
+      role: "Sudent",
+      company: "SMK Amaliah",
+      desc: "Mempelajari dasar pemrograman",
+      tags: ["Laravel", "Tailwind", "Figma", "Git"],
+    },
+    {
+      period: "6 Months",
       role: "Team Support",
-      company: "PT.WAN Teknologi internasional",
-      desc: "Membangun UI menggunakan React & Tailwind.",
-      tags: ["React", "Tailwind", "Figma", "Git"],
-    },
-    {
-      period: "2022 — 2024",
-      role: "Web Developer",
-      company: "CV. Digital Kreasi",
-      desc: "Fullstack Laravel + Vue + REST API.",
-      tags: ["Laravel", "Vue", "MySQL", "API"],
-    },
-    {
-      period: "2021 — 2022",
-      role: "Freelance",
-      company: "Self-employed",
-      desc: "Handle banyak client & project.",
-      tags: ["HTML", "JS", "WordPress"],
+      company: "PT WAN Teknologi Internasional",
+      desc: "Membangun Seo website perusahaan",
+      tags: ["Laravel", "React", "MySQL", "API"],
     },
   ];
 
   const certifications = [
-    { name: "Introduction to Information Security Course", issuer: "Cyber Academy", year: "2025", image: "/public/images/certificate/introduction.png" },
-    { name: "Belajar Dasar Pemrograman", issuer: "Dicoding", year: "2026", image: "/public/images/certificate/dasarpemrograman.png" },
+    { name: "Introduction to Information Security Course", issuer: "Cyber Academy", year: "2025", image: "/images/certificate/introduction.png" },
+    { name: "Belajar Dasar Pemrograman", issuer: "Dicoding", year: "2026", image: "/images/certificate/dasarpemrograman.png" },
   ];
 
   return (
