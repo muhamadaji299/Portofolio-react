@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "category": "none publish",
+    "title": "Wan Solution",
+    "desc": "Sistem manajemen inventaris berbasis web.",
+    "tools": [
+      "Laravel",
+      "MySQL",
+      "Tailwind",
+      "Java Script"
+    ],
+    "year": "2024",
+    "image": "/images/web-wansolution.png"
+  },
+  {
+    "id": 2,
+    "category": "none publish",
+    "title": "Zii Store",
+    "desc": "Website e-commerce dan manajemen toko online.",
+    "tools": [
+      "Laravel",
+      "Tailwind",
+      "Mysql",
+      "JavaScript"
+    ],
+    "year": "2024",
+    "image": "/images/zii-store.png"
+  },
+  {
+    "id": 3,
+    "category": "none publish",
+    "title": "Zii Properti",
+    "desc": "Website company profile untuk agen properti modern.",
+    "tools": [
+      "Laravel",
+      "Tailwind",
+      "Mysql",
+      "JavaScript"
+    ],
+    "year": "2023",
+    "image": "/images/zii-properti.png"
+  },
+  {
+    "id": 4,
+    "category": "none publish",
+    "title": "Creative Digital",
+    "desc": "Desain landing page memukau untuk agensi kreatif.",
+    "tools": [
+      "Laravel",
+      "Tailwind",
+      "Mysql",
+      "JavaScript"
+    ],
+    "year": "2023",
+    "image": "/images/creative-digital.png"
+  },
+  {
+    "id": 5,
+    "category": "none publish",
+    "title": "Portfolio Personal",
+    "desc": "Website interaktif untuk portfolio personal.",
+    "tools": [
+      "Laravel",
+      "Tailwind",
+      "Mysql",
+      "JavaScript"
+    ],
+    "year": "2024",
+    "image": "/images/portofolio.png"
+  },
+  {
+    "id": 6,
+    "category": "none publish",
+    "title": "Portfolio Personal",
+    "desc": "Website interaktif untuk portfolio personal.",
+    "tools": [
+      "Laravel",
+      "Tailwind",
+      "Mysql",
+      "JavaScript"
+    ],
+    "year": "2024",
+    "image": "/images/e-library.png"
+  },
+  {
+    "id": 6,
+    "category": "none publish",
+    "title": "Portfolio Personal",
+    "desc": "Website interaktif untuk portfolio personal.",
+    "tools": [
+      "Laravel",
+      "Tailwind",
+      "Mysql",
+      "JavaScript"
+    ],
+    "year": "2024",
+    "image": "/images/go-flast.png"
+  }
+]

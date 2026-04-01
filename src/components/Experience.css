@@ -1,0 +1,87 @@
+/* ── CERTIFICATE LIGHTBOX ── */
+.cert-card {
+  transition: transform 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.cert-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.cert-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+
+
+.cert-lightbox-content {
+  position: relative;
+  max-width: 800px;
+
+  background: var(--cream);
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+  animation: fadeUp 0.4s ease-out both;
+}
+
+.cert-lightbox-content img {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: cover;
+  display: block;
+}
+
+.cert-lightbox-info {
+  padding: 24px;
+  text-align: center;
+  border-top: 1px solid var(--dark-border);
+}
+
+.cert-lightbox-info h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.8rem;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.cert-lightbox-info p {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.9rem;
+  color: var(--red);
+  letter-spacing: 0.05em;
+}
+
+.cert-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  background: rgba(26, 26, 26, 0.6);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: none;
+  z-index: 10;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.cert-lightbox-close:hover {
+  background: var(--red);
+  transform: scale(1.05);
+}
